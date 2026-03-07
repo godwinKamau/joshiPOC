@@ -29,4 +29,4 @@ fetch('https://openrouter.ai/api/v1/chat/completions', {
     }
   }),
 }).then(res => res.json())
-.then(data => console.log("Summary: ",data.choices[0].message, "\n" , "Data: ", data))
+.then(data => console.log("FullData: ", data, "\n *********FULL DATA END*********** \n\n", "Summary: \n",data.choices[0].message.content))
